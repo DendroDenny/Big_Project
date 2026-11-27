@@ -2,4 +2,5 @@ import requests
 
 endpoint = "http://localhost:8000/api/"
 
-get_response = requests.get(endpoint, params={"abc": 123}, json={"query": "Hello World!"})
+get_response = requests.post(endpoint, json={"title": "Abc123", "content": "Hello world", "price": "abc134"})
+print(get_response.json())
