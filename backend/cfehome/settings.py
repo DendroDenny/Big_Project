@@ -159,8 +159,8 @@ if not ALGOLIA_APPLICATION_ID or not ALGOLIA_API_KEY:
     )
 
 ALGOLIA = {
-    'APPLICATION_ID': 'PEYP4DGJ8D',
-    'API_KEY': '77a7cb26ba444538cf4a6dcb099700b8',
+    'APPLICATION_ID': '',
+    'API_KEY': '',
 }
 
 
