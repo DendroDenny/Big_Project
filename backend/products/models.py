@@ -44,6 +44,10 @@ class Product(models.Model):
         return self.get_absolute_url()
 
     @property
+    def user_username(self):
+        return self.user.username if self.user else None
+
+    @property
     def path(self):
         return f"/products/{self.pk}/"
 

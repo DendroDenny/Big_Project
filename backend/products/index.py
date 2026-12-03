@@ -10,7 +10,7 @@ class ProductIndex(AlgoliaIndex):
         'title',
         'body',
         'price',
-        'user',
+        ('user_username', 'user'),
         'public',
         'path',
         'endpoint',
